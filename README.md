@@ -1,3 +1,7 @@
+<p align="center">
+<a href="https://layer6.ai/"><img src="https://github.com/layer6ai-labs/DropoutNet/blob/master/logs/logobox.jpg" width="180"></a>
+</p>
+
 # Relating Regularization and Generalization through the Intrinsic Dimension of Activations
 
 Code accompanying the NeurIPS 2022 [OPT](https://opt-ml.org/) and [HITY](https://hity-workshop.github.io/NeurIPS2022/) Workshop paper:
@@ -7,7 +11,7 @@ Bradley Brown\,
 Jordan Juravsky\,
 Anthony L. Caterini\,
 Gabriel Loaiza-Ganem<br/>
-[arXiv](https://arxiv.org/abs/2211.13239) | Video (Coming soon!)
+[arXiv](https://arxiv.org/abs/2211.13239)
 
 This repository enables training CNNs and transformer models while measuring the intrinsic dimension of activations through training. 
 
@@ -101,14 +105,10 @@ We find that periods of rapid generalization are co-occurent with rapid drops in
 ## BibTeX
 
 ```
-@misc{https://doi.org/10.48550/arxiv.2211.13239,
-  doi = {10.48550/ARXIV.2211.13239},
-  url = {https://arxiv.org/abs/2211.13239},
-  author = {Brown, Bradley C. A. and Juravsky, Jordan and Caterini, Anthony L. and Loaiza-Ganem, Gabriel},
-  keywords = {Machine Learning (cs.LG), Artificial Intelligence (cs.AI), FOS: Computer and information sciences, FOS: Computer and information sciences},
-  title = {Relating Regularization and Generalization through the Intrinsic Dimension of Activations},
-  publisher = {arXiv},
-  year = {2022},
-  copyright = {Creative Commons Attribution 4.0 International}
+@article{brown2022relating,
+  title={Relating regularization and generalization through the intrinsic dimension of activations},
+  author={Brown, Bradley CA and Juravsky, Jordan and Caterini, Anthony L and Loaiza-Ganem, Gabriel},
+  journal={arXiv preprint arXiv:2211.13239},
+  year={2022}
 }
 ```
